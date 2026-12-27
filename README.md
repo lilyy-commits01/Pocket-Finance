@@ -1,6 +1,8 @@
 # Pocket Finance
 
 Site pédagogique en français sur les banques, la monnaie, les prix, le budget, l'épargne et les marchés. Le projet utilise HTML, CSS et JavaScript simples : aucun framework ni étape de compilation n'est nécessaire.
+Un site qui porte sur la finance de façon simple et facile a comprendre .
+
 
 ## Lancer le site sur Windows
 
