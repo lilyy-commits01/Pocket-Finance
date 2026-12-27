@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Calculateurs pédagogiques Pocket Finance : intérêts composés, pouvoir d'achat, budget et épargne de précaution.">
+  <title>Outils éducatifs — Pocket Finance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="../index.html" aria-label="Pocket Finance — accueil"><span class="brand-mark" aria-hidden="true">P</span><span>Pocket Finance</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation-principale"><span class="sr-only">Ouvrir le menu</span><span aria-hidden="true">Menu</span></button>
+    <nav id="navigation-principale" class="main-nav" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="apprendre.html">Apprendre</a><a href="actualites.html">Actualités</a><a href="explorer.html">Explorer</a><a class="active" href="outils.html" aria-current="page">Outils</a><a href="a-propos.html">À propos</a></nav>
+  </div><section class="theme-ticker" aria-label="Thèmes du blog"><div class="theme-ticker-track">
+    <span><a href="../articles/banques.html">Banques</a> · <a href="../articles/creation-monetaire.html">Création monétaire</a> · <a href="../articles/inflation.html">Inflation</a> · <a href="../articles/index.html#epargne">Épargne</a> · <a href="../articles/index.html#budget">Budget</a></span><span aria-hidden="true">Banques · Création monétaire · Inflation · Épargne · Budget</span>
+  </div></section></header>
+  <main id="contenu">
+    <header class="page-header"><div class="shell"><p class="eyebrow">Outils &amp; simulateurs</p><h1>Tester des <em>hypothèses</em></h1><p>Ces calculateurs illustrent des formules à partir des valeurs que vous saisissez. Ils ne prédisent ni rendement, ni inflation, ni résultat personnel.</p></div></header>
+    <div class="shell card-grid">
+      <section class="tool-panel">
+        <h2>Intérêts composés</h2><p>Projection mathématique avec un taux constant saisi par vous. Les versements mensuels sont supposés réalisés en fin de mois.</p>
+        <form class="form-grid" data-calculator="compound">
+          <div class="field"><label for="capital-initial">Capital initial (€)</label><input id="capital-initial" name="capital" type="number" min="0" step="any" required></div>
+          <div class="field"><label for="versement-mensuel">Versement mensuel (€)</label><input id="versement-mensuel" name="versement" type="number" min="0" step="any" required></div>
+          <div class="field"><label for="taux-annuel">Taux annuel hypothétique (%)</label><input id="taux-annuel" name="taux" type="number" min="0" step="any" required></div>
+          <div class="field"><label for="duree-annees">Durée (années)</label><input id="duree-annees" name="duree" type="number" min="0" step="1" required></div>
+          <button class="button button-primary" type="submit">Calculer</button>
+        </form>
+        <p class="tool-result" aria-live="polite">Saisissez vos hypothèses pour afficher un résultat.</p><p class="tool-disclaimer">Calcul simplifié : hors frais, impôts, inflation et variation du taux. Ce n'est pas une prévision.</p>
+      </section>
+      <section class="tool-panel">
+        <h2>Érosion du pouvoir d'achat</h2><p>Estimation d'une valeur équivalente après une variation cumulée saisie par vous. Elle ne représente pas un indice publié.</p>
+        <form class="form-grid" data-calculator="purchasing-power">
+          <div class="field"><label for="somme-actuelle">Somme de départ (€)</label><input id="somme-actuelle" name="somme" type="number" min="0" step="any" required></div>
+          <div class="field"><label for="variation-prix">Variation cumulée hypothétique (%)</label><input id="variation-prix" name="variation" type="number" min="-99.99" step="any" required></div>
+          <button class="button button-primary" type="submit">Calculer</button>
+        </form>
+        <p class="tool-result" aria-live="polite">Saisissez vos hypothèses pour afficher un résultat.</p><p class="tool-disclaimer">Aucun chiffre d'inflation n'est fourni par défaut.</p>
+      </section>
+      <section class="tool-panel">
+        <h2>Répartition budgétaire indicative</h2><p>La méthode 50 / 30 / 20 est un repère adaptable, non une norme universelle. Entrez votre revenu pour voir cette répartition théorique.</p>
+        <form class="form-grid" data-calculator="budget">
+          <div class="field"><label for="revenu-mensuel">Revenu mensuel saisi (€)</label><input id="revenu-mensuel" name="revenu" type="number" min="0" step="any" required></div>
+          <button class="button button-primary" type="submit">Répartir</button>
+        </form>
+        <p class="tool-result" aria-live="polite">Saisissez une valeur pour afficher la répartition indicative.</p><p class="tool-disclaimer">Les besoins réels peuvent ne pas correspondre à cette répartition. Adaptez-la ou ignorez-la.</p>
+      </section>
+      <section class="tool-panel">
+        <h2>Objectif d'épargne de précaution</h2><p>Estimation fondée uniquement sur vos dépenses essentielles et un nombre de mois choisi par vous.</p>
+        <form class="form-grid" data-calculator="emergency">
+          <div class="field"><label for="depenses-essentielles">Dépenses essentielles mensuelles (€)</label><input id="depenses-essentielles" name="depenses" type="number" min="0" step="any" required></div>
+          <div class="field"><label for="mois-couverture">Nombre de mois choisi</label><input id="mois-couverture" name="mois" type="number" min="0" step="1" required></div>
+          <button class="button button-primary" type="submit">Calculer</button>
+        </form>
+        <p class="tool-result" aria-live="polite">Saisissez vos propres hypothèses pour afficher un résultat.</p><p class="tool-disclaimer">Aucune durée cible n'est recommandée ici : adaptez cet exercice à votre situation.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><a class="brand brand-light" href="../index.html" aria-label="Pocket Finance — accueil"><span class="brand-mark brand-mark-light" aria-hidden="true">P</span><span>Pocket Finance</span></a><p>Contenu pédagogique uniquement — ne constitue pas un conseil financier.</p></div></footer>
+  <script src="../js/main.js"></script><script src="../js/tools.js"></script>
+</body>
+</html>
