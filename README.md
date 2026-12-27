@@ -41,3 +41,4 @@ Site pédagogique en français sur les banques, la monnaie, les prix, le budget,
 - Les nombres de la méthode 50 / 30 / 20 sont présentés comme un repère budgétaire facultatif, pas comme une statistique ou une règle universelle.
 - Les calculateurs montrent uniquement les conséquences mathématiques des hypothèses saisies ; ce ne sont ni des prévisions ni des conseils.
 - Ajouter la mention : « Contenu pédagogique uniquement — ne constitue pas un conseil financier. »
+- 🔗 [Voir le site Pocket Finance](https://pocket-finance-github-upload-favico.vercel.app/)
